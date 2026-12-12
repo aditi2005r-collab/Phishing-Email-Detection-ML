@@ -49,7 +49,9 @@ The objective is to classify emails as phishing or legitimate using Machine Lear
 - Multi-Layer Perceptron (MLP)
 
 ## Model Evaluation
+### Model Accuracy Comparison
 
+![Model Accuracy Comparison](model_accuracy_comparison.png)
 The models were evaluated using accuracy, classification metrics and confusion matrices.
 
 Random Forest achieved the highest recorded accuracy of approximately 98.69% in the original internship experiment.
